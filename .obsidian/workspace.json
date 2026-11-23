@@ -1,0 +1,228 @@
+{
+  "main": {
+    "id": "35d4df9906f00fe1",
+    "type": "split",
+    "children": [
+      {
+        "id": "9227c8e528f5daaf",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "07d50ac5ad8062ab",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "xx-GMPrep/Summaries.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Summaries"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "87f3c672daa99511",
+    "type": "split",
+    "children": [
+      {
+        "id": "5f86b32ea558e763",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "69c71fd367a04b53",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "711ed49bb45c830f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "bb2aecf6dc278a6e",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "58563e736d2dad3a",
+    "type": "split",
+    "children": [
+      {
+        "id": "f97e86bcbc7a72cf",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e2c7ffd78dc0d344",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "03-Factions/The Choir of the Hollow Crown.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "9d09088aca391f02",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "03-Factions/The Choir of the Hollow Crown.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "0a0cfcdcb60cb5db",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "6bd6b95d3be7416f",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "619fb539986ce070",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "03-Factions/The Choir of the Hollow Crown.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "07d50ac5ad8062ab",
+  "lastOpenFiles": [
+    "06-Locations/Bowmore Manor.md",
+    "xx-GMPrep/Summaries.md",
+    "06-Locations/The Devil’s Tooth.md",
+    "06-Locations/The Boathouse.md",
+    "06-Locations/Gaddoc Rail Station.md",
+    "06-Locations/Flooded Watch-Station Cellar.md",
+    "06-Locations/Edric’s Mastercraft Hardware (The Basement Table).md",
+    "06-Locations/Charterhall University & Precinct Archives.md",
+    "06-Locations/Arms of the Weeping Lady.md",
+    "04-DaramatisPersonae/Tamsin Kell.md",
+    "04-DaramatisPersonae/Veldren.md",
+    "05-Districts/Charterhall.md",
+    "05-Districts/Nightmarket.md",
+    "05-Districts/Six Towers.md",
+    "04-DaramatisPersonae/Stazia.md",
+    "04-DaramatisPersonae/Riven.md",
+    "04-DaramatisPersonae/Nyryx (Ghost).md",
+    "04-DaramatisPersonae/Lord Strangford.md",
+    "04-DaramatisPersonae/Lord Scurlock.md",
+    "04-DaramatisPersonae/Lady Bowmore (Ghost).md",
+    "04-DaramatisPersonae/Jeren.md",
+    "04-DaramatisPersonae/Father Yoren.md",
+    "04-DaramatisPersonae/Flint.md",
+    "04-DaramatisPersonae/Forgotten God.md",
+    "04-DaramatisPersonae/Hoxley.md",
+    "04-DaramatisPersonae/Hutch.md",
+    "xx-GMPrep",
+    "06-Locations",
+    "05-Districts",
+    "04-DaramatisPersonae",
+    "03-Factions",
+    "02-ScoresLogs",
+    "01-Scoundrels",
+    "00-TheCrew"
+  ]
+}
