@@ -8,7 +8,7 @@ tags:
 ## Cast & Entities Involved
 * **Scoundrels:** [[Arden Slane]], [[Weaver Clermont]], [[Kobb Keel]]
 * **Crew & Claims:** [[Hawkers]]
-* **NPCs:** [[Flint]] ( #ally )  
+* **NPCs:** [[Flint]] 
 * **District & Locations:** [[Six Towers]] — [[Bowmore Manor]]
 
 ## Narrative
