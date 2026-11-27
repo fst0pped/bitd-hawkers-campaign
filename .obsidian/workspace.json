@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "index.md",
+                "file": "02-Scores/00-Introduction.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "index"
+              "title": "00-Introduction"
             }
           }
         ]
@@ -190,6 +190,7 @@
   },
   "active": "07d50ac5ad8062ab",
   "lastOpenFiles": [
+    "index.md",
     "02-Scores/00-Introduction.md",
     "07-Locations/Ironhook Prison.md",
     "04-Factions/Inspectors.md",
@@ -209,7 +210,6 @@
     "08-Lore and Rules/Player Options During a Score.md",
     "03-Clocks and Downtime/Clocks Overview.md",
     "08-Lore and Rules/The Shattered Isles.md",
-    "index.md",
     "08-Lore and Rules/shattered_isles.png",
     "doskvol_map.png",
     "images",
