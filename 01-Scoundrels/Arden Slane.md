@@ -1,8 +1,7 @@
 ---
 tags:
-  - blades-in-the-dark
-  - pc
   - whisper
+  - crew
 heritage: Akoros
 background: Noble
 playbook: Whisper
@@ -15,6 +14,14 @@ rivals:
 publish: true
 ---
 *An arrogant, class-conscious Whisper who treats spiritcraft and occult power as a noble birthright.*
+
+> [!actions] Action Ratings & Resistance
+> | Insight (2) | Prowess (3) | Resolve (2) |
+> | :--- | :--- | :--- |
+> | **Hunt** `○ ○ ○ ○` | **Finesse** `○ ○ ○ ○` | **Attune** `● ● ○ ○` |
+> | **Study** `● ● ○ ○` | **Prowl** `○ ○ ○ ○` | **Command** `● ○ ○ ○` |
+> | **Survey** `● ○ ○ ○` | **Skirmish** `○ ○ ○ ○` | **Consort** `● ○ ○ ○` |
+> | **Tinker** `○ ○ ○ ○` | **Wreck** `○ ○ ○ ○` | **Sway** `○ ○ ○ ○` |
 ## Look, Drive & Belief
 * **Look:** Tailored suit paired with worn clothing.
 * **Drive & Belief:** Driven by arrogance, superiority, and wealth; classist (believes he is better than commoners).

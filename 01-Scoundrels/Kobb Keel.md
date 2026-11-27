@@ -1,9 +1,7 @@
 ---
 tags:
-  - blades-in-the-dark
-  - pc
   - leech
-  - shared-pc
+  - crew
 heritage: Skovlan
 background: Underworld
 playbook: Leech
@@ -16,6 +14,14 @@ rivals:
 publish: true
 ---
 *A perfectionist Skovlan underworld Leech who refuses second-rate work and chases high-end comfort to rise above his origins.*
+
+> [!actions] Action Ratings & Resistance
+> | Insight (2) | Prowess (1) | Resolve (1) |
+> | :--- | :--- | :--- |
+> | **Hunt** `○ ○ ○ ○` | **Finesse** `○ ○ ○ ○` | **Attune** `● ● ○ ○` |
+> | **Study** `● ● ○ ○` | **Prowl** `○ ○ ○ ○` | **Command** `○ ○ ○ ○` |
+> | **Survey** `○ ○ ○ ○` | **Skirmish** `○ ○ ○ ○` | **Consort** `○ ○ ○ ○` |
+> | **Tinker** `● ● ○ ○` | **Wreck** `● ○ ○ ○` | **Sway** `○ ○ ○ ○` |
 ## Drive & Belief
 * **Drive:** Driven by success, money, comfort, perfectionism, and reputation.
 * **Belief:** *"Only the finest — will not work with or deliver second-rate products. He is more than his upbringing."*
