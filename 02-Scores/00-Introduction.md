@@ -12,7 +12,7 @@ tags:
 * **District & Locations:** [[Six Towers]] — [[Bowmore Manor]]
 
 ## Narrative
-An urchin runs up to Arden's seat at [[The Veil]] in [[Nightmarket]] where he's nursing a Skovlan whisky with Weaver and putting the finishing touches on an import agreement with [[Hoxley]]. The urchin doesn't wait for pleasantries, he hands Arden a note and slips away to make his next delivery. "GET TO [[BOWMORE MANOR]] NOW. BRING YOUR LEECH. FLINT"
+An urchin runs up to Arden's seat at [[The Veil]] in [[Nightmarket]] where he's nursing a Skovlan whisky with Weaver and putting the finishing touches on an import agreement with [[Hoxley]]. The urchin doesn't wait for pleasantries, he hands Arden a note and slips away to make his next delivery. "GET TO [[BOWMORE MANOR]]. NOW. BRING YOUR LEECH. FLINT"
 
 > Question: How did a classist noble like Arden earn the trust of Flint, a street-level Six Towers spirit trafficker? How did Flint convince him he was more than just a common pusher?
 
