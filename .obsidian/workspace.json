@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "08-Lore and Rules/Gambling - Salt Fish.md",
+                "file": "01-Scoundrels/Weaver Clermont.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Gambling - Salt Fish"
+              "title": "Weaver Clermont"
             }
           }
         ]
@@ -190,8 +190,8 @@
   },
   "active": "07d50ac5ad8062ab",
   "lastOpenFiles": [
-    "01-Scoundrels/Weaver Clermont.md",
     "08-Lore and Rules/Gambling - Salt Fish.md",
+    "01-Scoundrels/Weaver Clermont.md",
     "02-Scores/00-Introduction.md",
     "New folder",
     "index.md",
