@@ -11,10 +11,10 @@ jobs:
     steps:
       - name: Notify Quartz site repository
         env:
-          TOKEN: ${{ secrets.SITE_DISPATCH_TOKEN }}
+          TOKEN: ${{ secrets.TRIGGER_BITD_SITE_UPDATE }}
         run: |
           if [ -z "$TOKEN" ]; then
-            echo "SITE_DISPATCH_TOKEN is not set"
+            echo "TRIGGER_BITD_SITE_UPDATE is not set"
             exit 1
           fi
           curl --fail --show-error --request POST \
