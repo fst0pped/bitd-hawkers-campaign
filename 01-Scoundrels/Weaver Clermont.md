@@ -32,4 +32,4 @@ publish: true
 ## Relationships & Hooks
 * **Ally (+):** **[[Jeren]]**, a Bluecoat archivist in **[[Charterhall University & Precinct Archives]]** who pulls manifests and deeds—but risks internal audit if pushed to alter files.
 * **Rival (-):** **[[Riven]]**, a chemist held in reserve to emerge organically during play.
-* **Vice (*Gambling*):** Plays at the **[[Flooded Watch-Station Cellar]]** run by **[[Hutch]]** and **[[The Gray Cloaks]]**%%, who share a grudge against **[[Lord Strangford]]**.%%
+* **Vice (*Gambling*):** Plays [[Salt Fish]] at the **[[Flooded Watch-Station Cellar]]** run by **[[Hutch]]** and **[[The Gray Cloaks]]**%%, who share a grudge against **[[Lord Strangford]]**.%%

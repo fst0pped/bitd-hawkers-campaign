@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02-Scores/00-Introduction.md",
+                "file": "08-Lore and Rules/Gambling - Salt Fish.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00-Introduction"
+              "title": "Gambling - Salt Fish"
             }
           }
         ]
@@ -190,9 +190,11 @@
   },
   "active": "07d50ac5ad8062ab",
   "lastOpenFiles": [
+    "01-Scoundrels/Weaver Clermont.md",
+    "08-Lore and Rules/Gambling - Salt Fish.md",
+    "02-Scores/00-Introduction.md",
     "New folder",
     "index.md",
-    "02-Scores/00-Introduction.md",
     "07-Locations/Ironhook Prison.md",
     "04-Factions/Inspectors.md",
     "04-Factions/_faction template 1.md",
@@ -218,7 +220,6 @@
     "03-Clocks and Downtime/_downtime template.md",
     "00-The Crew/Assets Overview.md",
     "03-Clocks and Downtime/_clocks downtime template.md",
-    "04-Factions/Bluecoats.md",
     "08-Lore and Rules",
     "03-Clocks and Downtime",
     "xx-GMPrep",
@@ -226,7 +227,6 @@
     "06-Districts",
     "05-NPCs",
     "04-Factions",
-    "02-Scores",
-    "01-Scoundrels"
+    "02-Scores"
   ]
 }
