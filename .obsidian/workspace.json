@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-The Crew/Hawkers.md",
+                "file": "00-The Crew/Distilled Spirit Echoes.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Hawkers"
+              "title": "Distilled Spirit Echoes"
             }
           }
         ]
@@ -190,6 +190,7 @@
   },
   "active": "07d50ac5ad8062ab",
   "lastOpenFiles": [
+    "00-The Crew/Hawkers.md",
     "xx-GMPrep/Distilled Spirit Echoes R&D & Secrets.md",
     "00-The Crew/Distilled Spirit Echoes.md",
     "01-Scoundrels/Arden Slane.md",
@@ -216,7 +217,6 @@
     "04-Factions/Inspectors.md",
     "04-Factions/_faction template 1.md",
     "07-Locations/The Veil.md",
-    "05-NPCs/Flint.md",
     "08-Lore and Rules/shattered_isles.png",
     "doskvol_map.png",
     "images",

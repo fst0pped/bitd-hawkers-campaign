@@ -1,5 +1,5 @@
 ---
-title: The Product — Distilled Spirit Echoes
+title: Distilled Spirit Echoes
 publish: true
 tags:
   - lore
@@ -7,7 +7,6 @@ tags:
   - hawkers
 ---
 
-# The Product — Distilled Echoes
 *A revolutionary, electroplasmic narcotic distilled from harvested spirit-memories—delivering crisp sensations, appetites, and experiences once accessible only through dangerous occult possession.*
 
 ## What the Crew Knows So Far
