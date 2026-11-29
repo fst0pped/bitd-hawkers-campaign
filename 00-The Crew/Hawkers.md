@@ -38,11 +38,11 @@ publish: true
 >     <span class="tile-title">☐ PERSONAL CLOTHIER</span>
 >     <span class="tile-desc">+1d engagement roll for social plans</span>
 >   </div>
->   <div class="turf-tile" data-links="right,down">
+>   <div class="turf-tile" data-links="down">
 >     <span class="tile-title">☐ LOCAL GRAFT</span>
 >     <span class="tile-desc">+2 coin for show of force or socialize</span>
 >   </div>
->   <div class="turf-tile" data-links="down">
+>   <div class="turf-tile" data-links="right,down">
 >     <span class="tile-title">☐ LOOKOUTS</span>
 >     <span class="tile-desc">+1d to Survey or Hunt on your turf</span>
 >   </div>
@@ -52,11 +52,11 @@ publish: true
 >   </div>
 >
 >   <!-- Row 2 -->
->   <div class="turf-tile" data-links="right">
+>   <div class="turf-tile" data-links="down">
 >     <span class="tile-title">☐ TURF</span>
 >     <span class="tile-desc">Territory</span>
 >   </div>
->   <div class="turf-tile" data-links="right">
+>   <div class="turf-tile" data-links="right,down">
 >     <span class="tile-title">☐ TURF</span>
 >     <span class="tile-desc">Territory</span>
 >   </div>
@@ -68,7 +68,7 @@ publish: true
 >     <span class="tile-title">☐ TURF</span>
 >     <span class="tile-desc">Territory</span>
 >   </div>
->   <div class="turf-tile" data-links="down">
+>   <div class="turf-tile">
 >     <span class="tile-title">☐ LUXURY VENUE</span>
 >     <span class="tile-desc">+1d to Consort and Sway on site</span>
 >   </div>
@@ -82,11 +82,11 @@ publish: true
 >     <span class="tile-title">☐ VICE DEN</span>
 >     <span class="tile-desc">(Tier roll) - Heat = coin in downtime</span>
 >   </div>
->   <div class="turf-tile" data-links="right">
+>   <div class="turf-tile">
 >     <span class="tile-title">☐ SURPLUS CACHES</span>
 >     <span class="tile-desc">+2 coin for product sale or supply</span>
 >   </div>
->   <div class="turf-tile">
+>   <div class="turf-tile" data-links="right">
 >     <span class="tile-title">☐ COVER OPERATION</span>
 >     <span class="tile-desc">-2 heat per score</span>
 >   </div>

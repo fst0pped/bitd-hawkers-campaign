@@ -1,8 +1,7 @@
 ---
-title: "Salt Fish"
+title: Salt Fish
 publish: true
 tags:
-  - blades-in-the-dark
   - lore
   - gambling
 ---
