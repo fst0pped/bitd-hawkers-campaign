@@ -1,13 +1,12 @@
 ---
-title: Downtime 01 — After [Score Name]
+title: Free play 01 — After [Downtime number]
 publish: false
 tags:
-  - downtime
+  - freeplay
 session: 1
-previous_score: "[[Score 01 - Name]]"
+previous_downtime: "[[Score 01 - Name]]"
 next_score: "[[Score 02 - Name]]"
 ---
-
 # Downtime 01 — After [[Score 01 - Name]]
 
 ## Payoff, Heat & Entanglements
