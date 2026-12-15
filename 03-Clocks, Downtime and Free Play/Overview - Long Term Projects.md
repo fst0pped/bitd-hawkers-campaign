@@ -1,5 +1,5 @@
 ---
-title: Long Term Projects Overview
+title: Overview - Long Term Projects
 publish: true
 tags:
   - "#dashboard"

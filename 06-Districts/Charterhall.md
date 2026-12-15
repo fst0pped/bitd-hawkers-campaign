@@ -36,5 +36,5 @@ landmarks:
 ## Key Locations & Notables
 * **[[Charterhall University & Precinct Archives]]:** Center of academic research and Bluecoat recordkeeping, where **[[Weaver Clermont]]**'s ally **[[Jeren]]** pulls manifests and deeds%% — and beneath which lies the Choir's hidden shrine %%.
 * **[[Bellweather Crematorium]]:** The Spirit Wardens’ monolithic necropolis just across Main Bridge from the university and legal quarters.
-* **High-Society Salons:** Private townhouses where the upper crust can conduct business comfortably and surreptitiously. %%where **[[Nyryx]]** (possessor ghost rival to **[[Arden Slane]]**) can hijack hosts mid-deal.%%
+* **High-Society Salons:** Private townhouses where the upper crust can conduct business comfortably and surreptitiously. %%where **[[Nyryx (Ghost)]]** (possessor ghost rival to **[[Arden Slane]]**) can hijack hosts mid-deal.%%
 %%* **[[Lord Strangford]]:** * Hidden Antagonist: * Leviathan Hunter shipping magnate operating out of Charterhall and the Docks — responsible for sabotaging Bowmore Manor and framing [[The Grey Cloaks]] .%%

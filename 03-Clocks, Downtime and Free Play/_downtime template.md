@@ -19,15 +19,15 @@ previous_score: "[[Score 01 - Name]]"
   * *Activity 1:* Indulge Vice (*Weird*) with [[Father Yoren]] at [[Arms of the Weeping Lady]] — cleared X Stress.
   * *Activity 2:* *[e.g., Gather Information on [[Bowmore Manor]]'s ritual chamber]*
 * **[[Weaver Clermont]]:**
-  * *Activity 1:* Indulge Vice (*Gambling*) with [[Hutch]] at [[Flooded Watch-Station Cellar]] — cleared X Stress (ticked [[Clocks Overview#The Grey Cloaks Scrub Precinct Disciplinary Files|Grey Cloaks Clock]]).
+  * *Activity 1:* Indulge Vice (*Gambling*) with [[Hutch]] at [[Flooded Watch-Station Cellar]] — cleared X Stress (ticked [[Overview - Clocks#The Grey Cloaks Scrub Precinct Disciplinary Files|Grey Cloaks Clock]]).
   * *Activity 2:* Acquire Asset — secured **[[Assets Overview#Asset Name|Asset Name]]** (Quality X) for [[Score 02 - Name]].
 * **[[Kobb Keel]]:**
   * *Activity 1:* Indulge Vice (*Luxury*) with [[Edric]] at [[Edric’s Mastercraft Hardware (The Basement Table)]] — cleared X Stress.
   * *Activity 2:* Long-Term Project — *"[Project Name]"* (`○○○○○○` X/6).
 
 ## Faction Turn & Clock Ticks
-* **[[Clocks Overview#The Gondoliers Blockade the Six Towers Canals|The Gondoliers — Blockade the Six Towers Canals]]:** `0/6` → `2/6` *(Ticked during Downtime)*.
-* **[[Clocks Overview#The Circle of Flame Call in the Workshop Debt|Circle of Flame — Call in the Workshop Debt]]:** `0/6` → `1/6` *(Non-occult score completed)*.
+* **[[Overview - Clocks#The Gondoliers Blockade the Six Towers Canals|The Gondoliers — Blockade the Six Towers Canals]]:** `0/6` → `2/6` *(Ticked during Downtime)*.
+* **[[Overview - Clocks#The Circle of Flame Call in the Workshop Debt|Circle of Flame — Call in the Workshop Debt]]:** `0/6` → `1/6` *(Non-occult score completed)*.
 
 %% ## GM Notes (Hidden)
 * **Secret Clock Ticks:**

@@ -1,5 +1,5 @@
 ---
-title: "Score: Snooze you lose"
+title: "Score 02: Snooze you lose"
 publish: true
 tags:
   - score

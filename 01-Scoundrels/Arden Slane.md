@@ -31,5 +31,5 @@ publish: true
 * **Gear:** Fine lightning hook, fine spirit mask, electroplasm vials, spirit bottles (2), ghost key, demonbane charm.
 ## Relationships & Hooks
 * **Ally (+):** **[[Flint]]**, a Six Towers spirit trafficker who bridges Arden's aristocratic occultism to street-level spirit trade and early warnings.
-* **Rival (-):** **[[Nyryx]]**, a possessor ghost who wears living hosts like coats—threatening to hijack Charterhall deals, spirit containment rigs, or bystanders during rituals.
+* **Rival (-):** **[[Nyryx (Ghost)]]**, a possessor ghost who wears living hosts like coats—threatening to hijack Charterhall deals, spirit containment rigs, or bystanders during rituals.
 * **Vice (*Weird*):** Indulges behind heavy curtains at **[[Arms of the Weeping Lady]]** with **[[Father Yoren]]**.

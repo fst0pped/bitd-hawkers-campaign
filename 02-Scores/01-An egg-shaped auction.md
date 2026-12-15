@@ -1,5 +1,5 @@
 ---
-title: "Score: An egg-shaped auction"
+title: "Score 01: An egg-shaped auction"
 publish: true
 tags:
   - score
@@ -8,7 +8,7 @@ session: 1
 ---
 ## Summary
 
-The Circle of Flame asked the crew to retrieve an occult egg-shaped stone as downpayment on their gift of arcane tomes to help populate the [[Hawkers]] workshop. The egg is an artifact from [[05-NPCs/Lord Scurlock|Lord Scurlock]]'s personal collection and is believed to have significant occult power. The crew agreed, but not before [[Weaver Clermont]] negotiated an additional 6 coin to help the crew bring production online and get up to speed, but this ticked a segment on the clock for [[Clocks Overview#The Circle of Flame Call in the Workshop Debt|The Circle of Flame Call in the Workshop Debt]]
+The Circle of Flame asked the crew to retrieve an occult egg-shaped stone as downpayment on their gift of arcane tomes to help populate the [[Hawkers]] workshop. The egg is an artifact from [[05-NPCs/Lord Scurlock|Lord Scurlock]]'s personal collection and is believed to have significant occult power. The crew agreed, but not before [[Weaver Clermont]] negotiated an additional 6 coin to help the crew bring production online and get up to speed, but this ticked a segment on the clock for [[Overview - Clocks#The Circle of Flame Call in the Workshop Debt|The Circle of Flame Call in the Workshop Debt]]
 
 They started with information gathering. [[Arden Slane]] went to the auction house to try and find out more information about the egg and where it was being held. Arden was only able to elicit limited information. The front of house person couldn't divulge the whereabouts of the egg, only that it had been assessed by a member of the [[Charterhall University]] faculty, from the *Morlan Hall of Unnatural Philosophy*. He had seen the egg briefly when it was assessed and it would fit into the palm of his hand.
 

@@ -1,5 +1,5 @@
 ---
-title: Free play 01 —Inveggstigations
+title: Free play 01 - Inveggstigations
 publish: true
 tags:
   - freeplay
