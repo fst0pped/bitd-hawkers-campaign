@@ -11,8 +11,8 @@ crew_role: Lair / Turf
 factions:
   - "[[The Dimmer Sisters]]"
   - "[[04-Factions/Lord Scurlock]]"
-  - "[[The Grey Cloaks]]"
   - "[[The Gondoliers]]"
+  - "[[The Gray Cloaks]]"
 notables:
   - "[[Lady Bowmore (Ghost)]]"
   - "[[Tamsin Kell]]"
@@ -37,7 +37,7 @@ landmarks:
 * **[[The Dimmer Sisters]] (Tier II, -1):** Reclusive occultists who treat Six Towers spirit-craft as their private domain; already hostile to the crew, **[[Hoxley]]**, and **[[Flint]]**.
 * **[[04-Factions/Lord Scurlock]] (Tier III, +1):** Ancient vampire/occultist lord holding court in a warded manor; views the crew as useful, deniable errand-runners.
 * **[[The Gondoliers]] (Tier III, -2):** Canal boatmen and ancient spiritual caretakers of the city, burned when the crew acquired **[[The Boathouse]]**.
-* **[[The Grey Cloaks]] (Tier II, 0):** Disgraced ex-Bluecoats running an underground gambling den out of the **[[Flooded Watch-Station Cellar]]** under **[[Hutch]]**.
+* **[[The Gray Cloaks]] (Tier II, 0):** Disgraced ex-Bluecoats running an underground gambling den out of the **[[Flooded Watch-Station Cellar]]** under **[[Hutch]]**.
 ## Key Locations & Notables
 * **[[Bowmore Manor]]:** Scorched, leviathan-tainted estate housing the crew's lair and Workshop%% under an uneasy truce with **[[Tamsin Kell]]** — while **[[Lady Bowmore (Ghost)]]** haunts the ruined east wing demanding her ritual be finished %%.
 * **[[The Boathouse]]:** Secret canal slip under [[Bowmore Manor]] giving the crew quiet water access in and out of the district.

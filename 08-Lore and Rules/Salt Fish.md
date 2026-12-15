@@ -43,4 +43,4 @@ tags:
 ---
 
 ## Known Dens & Regulars
-* **[[Flooded Watch-Station Cellar]]:** Run by **[[Hutch]]** and **[[The Grey Cloaks]]** in **[[Six Towers]]**—the exact table where **[[Weaver Clermont]]** reliably loses his Coin indulging his *Gambling* vice.
+* **[[Flooded Watch-Station Cellar]]:** Run by **[[Hutch]]** and **[[The Gray Cloaks]]** in **[[Six Towers]]**—the exact table where **[[Weaver Clermont]]** reliably loses his Coin indulging his *Gambling* vice.

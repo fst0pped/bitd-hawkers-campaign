@@ -23,4 +23,4 @@ notables: []
 ## Hooks & Active Threats
 * **Heat & Wanted Levels:** The higher the crew’s Heat and Wanted Level climb—especially from sloppy operations in **[[Charterhall]]**—the more likely an Inspector takes personal interest in connecting the dots back to **[[Six Towers]]**.
 * **Archival Overlap:** Because **[[Weaver Clermont]]**’s contact **[[Jeren]]** works inside the precinct archives, pulling too many records or making noisy inquiries risks tipping off an Inspector reviewing the same files.
-%% * **Strangford & The Grey Cloaks:** An Inspector quietly auditing the [[The Grey Cloaks]]’ disciplinary files could either inadvertently expose [[Lord Strangford]]’s cover-up at [[Bowmore Manor]]—or corner [[Jeren]] and [[Weaver Clermont]] first. %%
+%% * **Strangford & The Gray Cloaks:** An Inspector quietly auditing the [[The Gray Cloaks]]’ disciplinary files could either inadvertently expose [[Lord Strangford]]’s cover-up at [[Bowmore Manor]]—or corner [[Jeren]] and [[Weaver Clermont]] first. %%

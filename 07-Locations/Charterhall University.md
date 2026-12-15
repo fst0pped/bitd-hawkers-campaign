@@ -9,7 +9,7 @@ notables: []
 factions:
   - "[[Sparkwrights]]"
   - "[[The Inspectors]]"
-  - Bell-Tower Syndicate
+  - "[[Bell-Tower Syndicate]]"
 ---
 *Sprawling Gothic lecture halls, soot-darkened libraries, and gaslit quadrangles where Doskvol’s ambitious heirs, future magistrates, and budding electroplasmic engineers cram for prestige.*
 ## Description & Vibe

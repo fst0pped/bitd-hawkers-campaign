@@ -10,7 +10,7 @@ vice_purveyor: "[[Father Yoren]]"
 allies:
   - "[[Flint]]"
 rivals:
-  - "[[Nyryx]]"
+  - "[[Nyryx (Ghost)]]"
 publish: true
 ---
 *An arrogant, class-conscious Whisper who treats spiritcraft and occult power as a noble birthright.*

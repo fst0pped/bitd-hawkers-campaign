@@ -21,7 +21,7 @@
 	- Did Weaver's trading family use this supplier for their own bespoke tailoring needs? acquiring this claim might mean doing them a favour to convince them to outfit the black sheep of the family.
 	- Kobb may already have an account here, as an old luxury supplier before he got cut off - acquiring this claim may mean settling his outstanding tab.
 
-- **Lookouts - _The Old Bell-Tower & Rooftop Catwalks_ (Charterhall University):** Taking the high bell-tower lofts and slate-roof walkways currently used by **[[The Bell-Tower Syndicate]]** gives your crew eyes across the university quadrangles—spotting **[[Spirit Wardens]]** death-seeker crows, **[[Bluecoats]]** raids, and campus proctors long before they reach your dealers.
+- **Lookouts - _The Old Bell-Tower & Rooftop Catwalks_ (Charterhall University):** Taking the high bell-tower lofts and slate-roof walkways currently used by **[[Bell-Tower Syndicate]]** gives your crew eyes across the university quadrangles—spotting **[[Spirit Wardens]]** death-seeker crows, **[[Bluecoats]]** raids, and campus proctors long before they reach your dealers.
 
 - **Informants - _The Retail & Stallholders' Union_ (Branches in all districts):** A semi-official mutual-aid society of licensed market stallholders, apothecaries, vintners, pawn-brokers, and neighborhood shopkeepers—legitimate enough to pay city tariffs, pragmatic enough that half its committee runs a quiet black-market sideline behind the counter. Weaver doesn't have to kick down doors to claim it—he joins or muscles onto the Guild's Arbitration & Tariff Committee using his Akorosi merchant pedigree, Fine Cover Identity, and Ghost Contract (resolving supplier disputes, cutting out a predatory middleman, or exposing the trading family rivals who passed him over).
 
@@ -29,6 +29,6 @@
 
 # Turf
 
-- **The Dormitory Quadrangles & East Gate Taverns (Charterhall):** The late-night student pubs and boarding houses just outside **[[Charterhall University]]**—currently held by **[[The Bell-Tower Syndicate]]** and ripe for a hostile takeover.
+- **The Dormitory Quadrangles & East Gate Taverns (Charterhall):** The late-night student pubs and boarding houses just outside **[[Charterhall University]]**—currently held by **[[Bell-Tower Syndicate]]** and ripe for a hostile takeover.
 
 - **The Canal Locks at Ash-Bridge (Six Towers / Charterhall Crossing):** The mist-choked bridge and canal lock connecting your **[[Six Towers]]** lair directly to your **[[Charterhall]]** buyers—controlling it secures your smuggling route and keeps rival gangs from taxing your runners.

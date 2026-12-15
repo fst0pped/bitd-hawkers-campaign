@@ -24,7 +24,7 @@ Spigot was impressed with the document and appreciative of the warning. He sent 
 ## Cast & Entities Involved
 * **Scoundrels:** [[Weaver Clermont]], [[Kobb Keel]]
 * **Crew & Claims:** [[Hawkers]]
-* **Factions:**  [[The Cult of The Guardian of the Gates]] (Third Party)
+* **Factions:**  [[Cult of The Guardian of the Gates]] (Third Party)
 * **NPCs:** [[Snooze]] (Witness), [[Spigot]] (Faction Leader)
 * **District & Locations:** [[Six Towers]] - [[ Abandoned Manor house (Guardian of the Gates)]]
 
@@ -35,5 +35,5 @@ Spigot was impressed with the document and appreciative of the warning. He sent 
 	* Weaver took a bargain with the consequence that the cult will remember his face and will be looking out for him.
 
 ## Aftermath & Loose Ends
-* Introduced [[The Cult of The Guardian of the Gates]], a cult of a Forgotten God whose worshippers seem to be ritually burning arcane artifacts.
+* Introduced [[Cult of The Guardian of the Gates]], a cult of a Forgotten God whose worshippers seem to be ritually burning arcane artifacts.
 * [[Spigot]] seemed impressed and may be someone the Crew an approach for favours or to sell arcane trinkets.
