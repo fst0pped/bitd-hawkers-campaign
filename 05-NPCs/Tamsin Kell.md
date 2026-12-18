@@ -10,7 +10,7 @@ location:
   - "[[Bowmore Manor]]"
   - "[[Six Towers]]"
 pc_connection:
-  - "[[The Hawkers]]"
+  - "[[Hawkers]]"
 vice_purveyor: false
 publish: false
 ---

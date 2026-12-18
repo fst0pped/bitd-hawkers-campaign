@@ -23,7 +23,7 @@ Spigot was impressed with the document and appreciative of the warning. He sent 
 
 ## Cast & Entities Involved
 * **Scoundrels:** [[Weaver Clermont]], [[Kobb Keel]]
-* **Crew & Claims:** [[Hawkers]]
+* **Crew & Claims:** [[00-The Crew/Hawkers]]
 * **Factions:**  [[Cult of The Guardian of the Gates]] (Third Party)
 * **NPCs:** [[Snooze]] (Witness), [[Spigot]] (Faction Leader)
 * **District & Locations:** [[Six Towers]] - [[ Abandoned Manor house (Guardian of the Gates)]]

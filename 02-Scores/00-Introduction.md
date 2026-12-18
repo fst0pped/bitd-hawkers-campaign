@@ -7,7 +7,7 @@ tags:
 
 ## Cast & Entities Involved
 * **Scoundrels:** [[Arden Slane]], [[Weaver Clermont]], [[Kobb Keel]]
-* **Crew & Claims:** [[Hawkers]]
+* **Crew & Claims:** [[00-The Crew/Hawkers]]
 * **NPCs:** [[Flint]] 
 * **District & Locations:** [[Six Towers]] — [[Bowmore Manor]]
 

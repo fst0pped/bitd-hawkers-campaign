@@ -2,7 +2,7 @@
 title: Welcome to Doskvol
 publish: true
 ---
-This is the campaign site for the [[Hawkers]] crew, a bunch of busy dads who only get to play once every month or two. 
+This is the campaign site for the [[00-The Crew/Hawkers]] crew, a bunch of busy dads who only get to play once every month or two. 
 
 The purpose of this site is to give us all somewhere that campaign notes can be shared so we can check-in between sessions or get back up to speed before game day with a minimum of hassle.
 

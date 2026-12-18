@@ -13,7 +13,7 @@ previous_score: "[[02-Snooze you lose]]"
 
 ## Entanglement: Questioning
 
-[[Jeren]] catches some heat from the [[Bluecoats]] due to a falsified a legal document found dumped in the canal bearing the Precinct Archive letterhead, but the [[Hawkers]] decided to make that go away by paying a 2 coin bribe. Jeren is secure in the knowledge that [[Weaver Clermont]] has his back and is still happy to do the occasional favour.
+[[Jeren]] catches some heat from the [[Bluecoats]] due to a falsified a legal document found dumped in the canal bearing the Precinct Archive letterhead, but the [[00-The Crew/Hawkers]] decided to make that go away by paying a 2 coin bribe. Jeren is secure in the knowledge that [[Weaver Clermont]] has his back and is still happy to do the occasional favour.
 
 ## Scoundrel Downtime Activities
 * **[[Weaver Clermont]]:**

@@ -9,7 +9,7 @@ location:
   - "[[Six Towers]]"
   - "[[Nightmarket]]"
 pc_connection:
-  - "[[The Hawkers]]"
+  - "[[Hawkers]]"
 vice_purveyor: false
 publish: true
 ---

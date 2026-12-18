@@ -8,7 +8,7 @@ tags:
 
 ## Summary & Engagement
 
-It's a misty evening on the canals and the [[Hawkers]] make their way into the boat shed and are not challenged. Their reconnaissance was correct and the owners of this boat shed don't have much to steal, much less guard.
+It's a misty evening on the canals and the [[00-The Crew/Hawkers]] make their way into the boat shed and are not challenged. Their reconnaissance was correct and the owners of this boat shed don't have much to steal, much less guard.
 
 The crew encounter a Gondolier patrol which triggers a timely *Flashback* to a pub where [[Weaver Clermont]] is plying an ex-gondolier with drinks and pumping him for information on faction greetings and pass-phrases. They are convincing enough to pass, but the Gondolier on the patrol boat watches them disappear into the mist and they know he suspects something isn't quite right.
 
@@ -24,7 +24,7 @@ The crew want to return the boat to where they found it to help obscure what has
 
 ## Cast & Entities Involved
 * **Scoundrels:** [[Weaver Clermont]], [[Arden Slane]], [[Kobb Keel]]
-* **Crew & Claims:** [[Hawkers]]
+* **Crew & Claims:** [[00-The Crew/Hawkers]]
 * **Factions:** [[The Gondoliers]], [[The Dimmer Sisters]]
 * **NPCs:** [[Stazia]]
 * **District & Locations:** [[Six Towers]] - [[Stazia's Apothecaria]]

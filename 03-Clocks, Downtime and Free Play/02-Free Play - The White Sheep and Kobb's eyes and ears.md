@@ -19,7 +19,7 @@ next_score: "[[03-Stoke the flames, Gondoliers vs Dimmers]]"
 
 ## Gather Information
 
-The [[Hawkers]] crew want to destabilise the quiet truce between [[The Gondoliers]] and [[The Dimmer Sisters]] and see if they can get both off of their backs. They plan to steal a Gondolier boat and go smash up [[Stazia]]'s apothecaria, stealing materials that Gondoliers would want access to.
+The [[00-The Crew/Hawkers]] crew want to destabilise the quiet truce between [[The Gondoliers]] and [[The Dimmer Sisters]] and see if they can get both off of their backs. They plan to steal a Gondolier boat and go smash up [[Stazia]]'s apothecaria, stealing materials that Gondoliers would want access to.
 
 [[Weaver Clermont]] walks the canals looking for a lapse in Gondolier security that will allow the crew to steal a boat. He has a big success and finds a repair shed where the Gondoliers have contracted out a boat repair to someone outside their organisation. The shed is unguarded and the boat will be easy to access.
 

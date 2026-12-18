@@ -9,7 +9,7 @@ faction:
 location:
   - "[[Charterhall]]"
 pc_connection:
-  - "[[The Hawkers]]"
+  - "[[Hawkers]]"
 vice_purveyor: false
 publish: false
 ---

@@ -104,7 +104,6 @@ publish: true
 * **Special Ability:** *The Good Stuff* — exquisite merchandise (product quality = Tier + 2), funded by books and artifacts supplied by the **[[Circle of Flame]]**.
 * **Starting Upgrades:** **[[The Boathouse]]** (secret canal access in Six Towers, claimed at the cost of burning **[[The Gondoliers]]**) and **Workshop** (equipped for occult tinkering, research and spirit-wrangling) funded by the **[[Circle of Flame]]**.
 * **Crew Contact:** **[[Hoxley]]**, a smuggler bridging **[[Six Towers]]** and **[[Nightmarket]]**.
-* **Starting Treasury:** 2 Coin%% (unspent — decide at session start whether to spend 1 Coin to buy a truce with [[Cult]]).%%
 ## Roster
 * **[[Arden Slane]]** — Whisper (Akoros, Noble)
 * **[[Weaver Clermont]]** — Spider (Akoros, Trade)
@@ -113,6 +112,6 @@ publish: true
 ## Faction Standings & Active Hooks
 * **Allies (+1):** **[[Circle of Flame]]** (expects a return on their Workshop/formula investment) and **[[04-Factions/Lord Scurlock]]** (sees a use the crew for deniable occult errands via **[[Hoxley]]**).
 * **Neutral (0):**%% **[[The Path of Echoes]]** (interested Charterhall buyers) and %%**[[The Gray Cloaks]]** (transactional gambling-den hosts)%% who share a grudge against **[[Lord Strangford]]**)%%.
-* **Hostile (-1):** **[[The Dimmer Sisters]]** (view the crew as rival occultists poaching Six Towers) and [[Cult]] (to be defined %%(furious that distilling Charterhall spirits starves [[Forgotten God]]%%; can be raised to 0 with 1 starting Coin).
+* **Hostile (-1):** **[[The Dimmer Sisters]]** (view the crew as rival occultists poaching Six Towers).
 * **Bitter Enemies (-2):** **[[The Gondoliers]]** (actively working against the crew over the stolen boathouse slip).
 %%* **Primary Arc:** Bound into the wreckage of **[[Bowmore Manor]]**—balancing **[[Tamsin Kell]]**'s pitch against **[[Lord Strangford]]** with **[[Lady Bowmore (Ghost)]]**'s demand for a *Ghost Contract* to finish her sabotaged demonic summoning.%%

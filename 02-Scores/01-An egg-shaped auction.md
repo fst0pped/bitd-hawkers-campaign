@@ -8,7 +8,7 @@ session: 1
 ---
 ## Summary
 
-The Circle of Flame asked the crew to retrieve an occult egg-shaped stone as downpayment on their gift of arcane tomes to help populate the [[Hawkers]] workshop. The egg is an artifact from [[05-NPCs/Lord Scurlock|Lord Scurlock]]'s personal collection and is believed to have significant occult power. The crew agreed, but not before [[Weaver Clermont]] negotiated an additional 6 coin to help the crew bring production online and get up to speed, but this ticked a segment on the clock for [[Overview - Clocks#The Circle of Flame Call in the Workshop Debt|The Circle of Flame Call in the Workshop Debt]]
+The Circle of Flame asked the crew to retrieve an occult egg-shaped stone as downpayment on their gift of arcane tomes to help populate the [[00-The Crew/Hawkers]] workshop. The egg is an artifact from [[05-NPCs/Lord Scurlock|Lord Scurlock]]'s personal collection and is believed to have significant occult power. The crew agreed, but not before [[Weaver Clermont]] negotiated an additional 6 coin to help the crew bring production online and get up to speed, but this ticked a segment on the clock for [[Overview - Clocks#The Circle of Flame Call in the Workshop Debt|The Circle of Flame Call in the Workshop Debt]]
 
 They started with information gathering. [[Arden Slane]] went to the auction house to try and find out more information about the egg and where it was being held. Arden was only able to elicit limited information. The front of house person couldn't divulge the whereabouts of the egg, only that it had been assessed by a member of the [[Charterhall University]] faculty, from the *Morlan Hall of Unnatural Philosophy*. He had seen the egg briefly when it was assessed and it would fit into the palm of his hand.
 
@@ -32,7 +32,7 @@ Arden made sure he gave the appearance of 'helping' while getting in the way and
 Weaver left the storage room and headed for [[Slone Tasker]]'s office where he alerted Slone to the chaos upstairs and worked a full and productive shift at the auction house. We agreed that Weaver's critical bonus could reflect a good impression on Slone that allows him to pick up future shifts at the auction house.
 ## Cast & Entities Involved
 * **Scoundrels:** [[Arden Slane]], [[Weaver Clermont]]
-* **Crew & Claims:** [[Hawkers]]
+* **Crew & Claims:** [[00-The Crew/Hawkers]]
 * **Factions:** [[Circle of Flame]] (Client)
 * **NPCs:** [[Arla Cravendale]] (Stooge), [[Slone Tasker]] (Mark), Lady Strangford (Collateral)
 * **District & Locations:** [[Charterhall]] - [[Charterhall Auction House]]
@@ -45,4 +45,4 @@ Weaver left the storage room and headed for [[Slone Tasker]]'s office where he a
 ## Aftermath & Loose Ends
 * [[Lord Scurlock's Egg]]
 * [[The Dimmer Sisters]] will want payback once they figure out who screwed them over.
-* Lady Strangford will remember [[Arla Cravendale]], and if she finds out her dress was ruined on the [[Hawkers]]' instruction she will not rest until she has satisfaction.
+* Lady Strangford will remember [[Arla Cravendale]], and if she finds out her dress was ruined on the [[00-The Crew/Hawkers]]' instruction she will not rest until she has satisfaction.
