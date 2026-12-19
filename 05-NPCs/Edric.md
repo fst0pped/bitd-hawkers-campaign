@@ -1,7 +1,7 @@
 ---
 publish: true
 tags:
-  - vice-purveyor
+  - vice-purveyor/luxury
 role: Master Toolmaker & Club Host
 status: Alive
 disposition: Transactional

@@ -1,6 +1,6 @@
 ---
 tags:
-  - vice-purveyor
+  - vice-purveyor/gambling
 role: Ex-Bluecoat Second-in-Command
 status: Alive
 disposition: Transactional

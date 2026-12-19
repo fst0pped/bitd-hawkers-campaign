@@ -1,0 +1,8 @@
+
+- **The Pivot:** Drop the "charitable hospice / bottling ghosts" framing that didn't click with Arden's player. Keep Father Toren's true nature hidden from the crew as GM-only knowledge.
+- **Why He’s at the House of the Weeping Lady:** Mother Narya’s soup kitchen and bunkhouse provide moral cover, unmissed debtors, and quiet culling grounds (honoring Lady Devera). Yoren offers "pain relief" that is linguistically true—trimming away the attachments/humanity that cause suffering, leaving husks/future hollows.
+- **Elemental Link Fix:** Instead of making Yoren a demon with a forced elemental domain, make him a **mortal-masked servant/conduit** for a demon at the heart of the **Cult of the Hollows** (feeding on emptiness/stillness, competing quietly for vessels rather than clashing head-on with **Setarra** or **Lord Scurlock**'s orbit).
+- **Arden’s Vice (The Masked Communion):** A _Guards! Guards_ × Freemasons × Ouija salon in the back rooms.
+    - _Stress relief:_ Aristocratic status, controlled occult authority, and hobnobbing with masked elites—no sadism required.    
+    - _Economy:_ Soup-kitchen husks supply the substrate off-stage; masked guests supply secrets, debts, and emotional charge; Yoren keeps Arden intact because a well-placed Whisper is valuable.    
+- **Arc & Entanglement Hooks:** Thread Yoren's salon guests and "cured" supplicants into **Bowmore / Strangford / Scurlock** leverage, and use overindulgence for social/contractual blowback rather than hollowing Arden.
