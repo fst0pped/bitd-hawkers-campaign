@@ -14,7 +14,7 @@ next_score: "[[03-Stoke the flames, Gondoliers vs Dimmers]]"
 - Veldren will be the crew's eyes and ears on the streets. As a psychonaut it won't look unusual for him to seek out and try new and exciting substances that hit the market. He's even happy to try the competition's wares and let them know how it compares.
 
 ### [[Weaver Clermont]]
-- Spends some time reconnoitring his cousin [[Riven]]'s Apothecary and surgery in Nightmarket. Riven is the 'white sheep' of the family - successful, generous, as far as we know perfectly law-abiding. He divides his time between paid work for private clients and voluntary medical service for the downtrodden of the factory district of Coalridge.
+- Spends some time reconnoitring his cousin [[05-NPCs/Riven]]'s Apothecary and surgery in Nightmarket. Riven is the 'white sheep' of the family - successful, generous, as far as we know perfectly law-abiding. He divides his time between paid work for private clients and voluntary medical service for the downtrodden of the factory district of Coalridge.
 - Weaver wants to find the skeletons in Riven's closet. surely he can't be as pure as he pretends?
 
 ## Gather Information

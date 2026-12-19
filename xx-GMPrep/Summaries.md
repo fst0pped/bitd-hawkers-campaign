@@ -35,7 +35,7 @@ publish: false
 * **Gear:** Fine cover identity, fine bottle of whiskey, blueprints, vial of slumber essence, concealed palm pistol, spiritbane charm
 * **Shrewd Friends:**
   * **Ally (+):** [[Jeren]], a Bluecoat archivist
-  * **Rival (-):** [[Riven]], a chemist
+  * **Rival (-):** [[05-NPCs/Riven]], a chemist
 
 ### Kobb Keel — Leech (Shared Character)
 * **Heritage & Background:** Skovlan, Underworld
@@ -121,4 +121,4 @@ Open in free play inside the ruined, soot-stained wing of [[Bowmore Manor]] whil
 * **[[Stazia]] (Apothecary — Kobb's Rival / [[The Dimmer Sisters]] Cohort):** Acts as the public face and supplier for the Dimmer Sisters in [[Six Towers]]. She competes with Kobb for rare reagents, peddles tainted knockoffs in [[Charterhall]] to frame [[Distilled Spirit Echoes]] as toxic, and tries to reverse-engineer Kobb's formulas.
 * **[[Flint]] (Spirit Trafficker — Arden's Ally):** Provides street-level intelligence in [[Six Towers]], warns Arden when Spirit Wardens or Dimmer Sisters are sweeping the district, and connects the crew to black-market ghost suppliers when fresh donors are scarce.
 * **[[Veldren]] (Psychonaut — Kobb's Ally):** Holds court at The Devil's Tooth in [[Nightmarket]]; tests Kobb's experimental distillates, trades rumors from Gaddoc Rail Station workers, and connects Kobb to high-end [[Nightmarket]] luxury suppliers.
-* **[[Riven]] (Chemist — Weaver's Rival):** Held in reserve to emerge organically—potentially revealed as the alchemical supplier backing [[Bell-Tower Syndicate]]'s imitator batches, a rival backed by the family members who passed Weaver over, or the chemist who stabilized the leviathan-blood bomb at [[Bowmore Manor]].
+* **[[05-NPCs/Riven]] (Chemist — Weaver's Rival):** Held in reserve to emerge organically—potentially revealed as the alchemical supplier backing [[Bell-Tower Syndicate]]'s imitator batches, a rival backed by the family members who passed Weaver over, or the chemist who stabilized the leviathan-blood bomb at [[Bowmore Manor]].

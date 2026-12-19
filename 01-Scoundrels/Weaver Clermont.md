@@ -10,7 +10,7 @@ vice_purveyor: "[[Hutch]]"
 allies:
   - "[[Jeren]]"
 rivals:
-  - "[[Riven]]"
+  - "[[05-NPCs/Riven]]"
 publish: true
 ---
 *A sharp-angled Spider passed over by his trading family, determined to build his own empire and bind deals in blood and ghost-light.*
@@ -31,5 +31,5 @@ publish: true
 * **Gear:** Fine cover identity, fine bottle of whiskey, blueprints, vial of slumber essence, concealed palm pistol, spiritbane charm.
 ## Relationships & Hooks
 * **Ally (+):** **[[Jeren]]**, a Bluecoat archivist in **[[Charterhall University & Precinct Archives]]** who pulls manifests and deeds—but risks internal audit if pushed to alter files.
-* **Rival (-):** **[[Riven]]**, a chemist held in reserve to emerge organically during play.
+* **Rival (-):** **[[05-NPCs/Riven]]**, a chemist held in reserve to emerge organically during play.
 * **Vice (*Gambling*):** Plays [[Salt Fish]] at the **[[Flooded Watch-Station Cellar]]** run by **[[Hutch]]** and **[[The Gray Cloaks]]**%%, who share a grudge against **[[Lord Strangford]]**.%%

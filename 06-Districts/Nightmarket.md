@@ -14,7 +14,7 @@ factions:
 notables:
   - "[[Veldren]]"
   - "[[Hoxley]]"
-  - "[[Riven]]"
+  - "[[05-NPCs/Riven]]"
   - "[[Edric]]"
 landmarks:
   - "[[The Devil’s Tooth]]"
